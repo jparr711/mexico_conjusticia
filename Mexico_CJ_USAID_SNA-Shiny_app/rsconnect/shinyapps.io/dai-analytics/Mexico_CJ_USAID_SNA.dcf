@@ -1,0 +1,14 @@
+name: Mexico_CJ_USAID_SNA
+title: Mexico_CJ_USAID_SNA
+username:
+account: dai-analytics
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 7013795
+bundleId: 6399676
+url: https://dai-analytics.shinyapps.io/Mexico_CJ_USAID_SNA/
+when: 1665673895.06594
+lastSyncTime: 1665673895.06595
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: src/mx_conjusticia_chihuahua_sna.R
